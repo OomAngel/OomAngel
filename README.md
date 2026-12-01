@@ -1,4 +1,9 @@
-### Angel Marquez Aguilar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img alt="I connect people and systems, to make digital twins of things that grow and move. AI Strategy, Data Sci &amp; Eng, 3D Sim &amp; Robotics" src="assets/header-light.png">
+</picture>
+
+### Angel Marquez-Aguilar
 
 Robotics and computer-vision engineer in the Netherlands. I build perception and control for robots
 that work in the field: 3D reconstruction of orchard trees, edge inference on NVIDIA Jetson, and
