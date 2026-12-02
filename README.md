@@ -6,11 +6,11 @@
 ### Angel Marquez-Aguilar
 
 <p>
-<a href="https://github.com/OomAngel/leap-jetson"><img src="assets/tiles/leap.gif" width="32%" alt="Hand tracking: the software left, the hands stayed."></a>
+<a href="https://oomangel.github.io/#orchard"><img src="assets/tiles/orchard.gif" width="32%" alt="3D: one apple tree laser-scanned before and after pruning in 2020 and 2021."></a>
 <a href="https://oomangel.github.io/#twin"><img src="assets/tiles/twin.gif" width="32%" alt="Simulation: a robot rehearses a pruning from 2020."></a>
-<a href="https://github.com/OomAngel/poesia"><img src="assets/tiles/poesia.png" width="32%" alt="Language: death writes rhymes, on request."></a>
-<a href="https://oomangel.github.io/#orchard"><img src="assets/tiles/orchard.png" width="32%" alt="3D: apple trees, one laser point at a time."></a>
+<a href="https://github.com/OomAngel/leap-jetson"><img src="assets/tiles/leap.gif" width="32%" alt="Hand tracking: the software left, the hands stayed."></a>
 <a href="https://oomangel.github.io/#groimp"><img src="assets/tiles/groimp.png" width="32%" alt="Plant modelling: plants grew in Java, I taught them Python."></a>
+<a href="https://github.com/OomAngel/poesia"><img src="assets/tiles/poesia.png" width="32%" alt="Language: death writes rhymes, on request."></a>
 <a href="https://oomangel.github.io/#forest"><img src="assets/tiles/forest.png" width="32%" alt="Team project: a forest that never grew, scanned by sensors that don't exist."></a>
 </p>
 
